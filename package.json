@@ -1,0 +1,8 @@
+{
+  "name": "arustydev-platform",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@skyjaflaum/tenjin-core": "0.1.0"
+  }
+}
