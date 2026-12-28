@@ -1,0 +1,42 @@
+{
+  "environment": "prod-canary",
+  "source": {
+    "repository": "skyjaflaum/dev",
+    "commit": "dd6a05fd8253579928f1c76118c2a419fbd9c477",
+    "workflowRun": 52178040667,
+    "attempt": 1
+  },
+  "compatibilityDate": "2026-12-06",
+  "core": {
+    "package": "@skyjaflaum/tenjin-core",
+    "version": "0.1.0",
+    "tarballSha256": "34fb18f0043b4569505abc3a02053cfb5fc2ad295a73122ebdaa7c8b9ab6a199",
+    "entrypoint": "dist/worker.mjs",
+    "trackingMigrations": [
+      "dist/workers/core/schema.sql",
+      "dist/workers/core/tracking.sql"
+    ]
+  },
+  "gateway": {
+    "artifact": 18003520873,
+    "archiveDigest": "sha256:b57579959bcfa2da0baac6ded9b9af87d7630ba58152166701cc81d4821c6c27",
+    "entrypoint": "dist/worker.mjs",
+    "files": {
+      "dist/tenjin--core/release/routes.mjs": "sha512-wuNoX1emgEVVnM9SHy2NqGbQ9gAnHmPJBFsUGDHRj+gNS64SppXLg6zuGuFVvuEvRwmPStL+CFtTLFIk/iZXKw==",
+      "dist/tenjin--core/release/telemetry.mjs": "sha512-oc0et5hTleBsr4yiUFBrYGZrTpfv7ms4NGLaHM9DTjEuHc4o90gzbiIOjJ3v7u1pqjWneNrsW76HV7C3JR2oVQ==",
+      "dist/tenjin--gateway/release/worker.mjs": "sha512-XNqbIrcZdaUYMCH4nKdEzNzNXqTxb4By4QpiXRk3XRcLW6R95UaCpj+jQN8IXUZWjamqxdFEbEtG9YBqnLENPw==",
+      "dist/worker.mjs": "sha512-MdOXV9ojKDSfjyUQiE79CEGCjzuT48YLB23VQFLUO9hEZpMv1Xm6Yjoyut+n392PAs1GDKZH+MXsuV84FWL+9g=="
+    }
+  },
+  "promotedFrom": {
+    "environment": "stage",
+    "platformCommit": "2ee590b3e5880d7b62338faef2872bf7aea3ea66",
+    "candidate": "dd6a05fd8253579928f1c76118c2a419fbd9c477",
+    "hostedEvidencePacket": "SF-CI-TEN-20261227-TRACK-STAGE-REVIEW-01"
+  },
+  "traffic": {
+    "mode": "synthetic-only",
+    "publicIngress": false,
+    "broaderTrafficEnabled": false
+  }
+}
