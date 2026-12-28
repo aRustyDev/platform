@@ -7,3 +7,5 @@ The exact Core version, npm URL and integrity are in [package-lock.json](package
 Run `npm ci --ignore-scripts` to install the lockfile-pinned package. Before deployment, verify the Core archive SHA-256 and the Gateway artifact and file digests. Apply the two packaged tracking migrations in order to the isolated Dev D1 database. Keep Core reachable only through the private Gateway binding. Exercise the tracking journey with synthetic credentials and capture hosted OBS-v1 for the exact serving versions.
 
 The [Stage release manifest](infra/tenjin/stage-release.json) promotes the same Core archive and Gateway bundle from the verified Dev release. Stage uses dedicated private Workers and D1. Use the authorized Stage dispatch to deploy, run the tracking smoke, and capture fresh OBS-v1 for the Stage versions. Prod promotion requires separate authorization and release evidence.
+
+The [Prod canary manifest](infra/tenjin/prod-canary-release.json) pins the verified Stage artifacts for a dedicated private Gateway, Core and D1. Run the smoke through the authorized synthetic caller and capture OBS-v1 for the canary versions. Broader traffic requires separate approval.
